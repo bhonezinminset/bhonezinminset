@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi, I'm Bhone Zin Min Set
 
-<!--
-**bhonezinminset/bhonezinminset** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Cybersecurity Undergraduate | Offensive Security Researcher | CTF Competitor**
 
-Here are some ideas to get you started:
+I am a third-year Cybersecurity student at the **University of Information Technology (UIT)** specializing in offensive security, adversary simulation, and low-level vulnerability research. My work centers on uncovering root-cause flaws across web applications, Active Directory environments, and compiled binaries.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### Core Competencies & Focus Areas
+* **Offensive Security & Red Teaming:** Active Directory enumeration, lateral movement, privilege escalation, and web application penetration testing.
+* **Binary Exploitation & Reverse Engineering:** Stack/heap exploitation, ROP chain construction, static/dynamic binary analysis, and exploit development (`pwntools`).
+* **Digital Forensics:** Memory forensics, network traffic inspection, artifact recovery, and incident timeline reconstruction.
+
+
+### Certifications
+* **CRTA** — Certified Red Team Analyst
+* **Web-RTA** — Web Red Team Analyst
+
+
+### Competitive Cybersecurity (CTFs)
+* **Singapore Cyber Conquest (SCC) 2026** — Competitor
+* **Myanmar Cyber Security Challenge (MCSC) 2026** — Competitor
+
+
