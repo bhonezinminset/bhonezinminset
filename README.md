@@ -17,6 +17,7 @@ I am a third-year Cybersecurity student at the **University of Information Techn
 
 
 ### Competitive Cybersecurity (CTFs)
+* **CTFtime Active Competitor** — Regularly competing in international Jeopardy and Attack-Defense CTFs listed on CTFtime.
 * **Singapore Cyber Conquest (SCC) 2026** — Competitor
 * **Myanmar Cyber Security Challenge (MCSC) 2026** — Competitor
 
